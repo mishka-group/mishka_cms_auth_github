@@ -5,7 +5,7 @@
 defmodule MishkaCmsAuthGitHub.MixProject do
   use Mix.Project
 
-  @version "0.0.5"
+  @version "0.0.6"
   @source_url "https://github.com/mishka-group/mishka_cms_auth_github"
 
   def project do
@@ -51,14 +51,14 @@ defmodule MishkaCmsAuthGitHub.MixProject do
   defp deps do
     [
       mishka_dep(:mishka_cms_core, "~> 0.0.9"),
-      {:ex_doc, "~> 0.40", only: :dev, runtime: false},
-      {:credo, "~> 1.7", only: [:dev, :test], runtime: false},
-      {:mix_audit, "~> 2.1", only: [:dev, :test], runtime: false},
-      {:sobelow, "~> 0.18", only: [:dev, :test], runtime: false},
-      {:jump_credo_checks, "~> 0.7", only: [:dev, :test], runtime: false},
-      {:ex_slop, "~> 0.4", only: [:dev, :test], runtime: false},
-      {:ex_dna, "~> 1.5", only: [:dev, :test], runtime: false},
-      {:dialyxir, "~> 1.4", only: [:dev, :test], runtime: false}
+      {:ex_doc, "~> 0.40.5", only: :dev, runtime: false},
+      {:credo, "~> 1.7 and >= 1.7.19", only: [:dev, :test], runtime: false},
+      {:mix_audit, "~> 2.1 and >= 2.1.5", only: [:dev, :test], runtime: false},
+      {:sobelow, "~> 0.19.0", only: [:dev, :test], runtime: false},
+      {:jump_credo_checks, "~> 0.7.1", only: [:dev, :test], runtime: false},
+      {:ex_slop, "~> 0.4.5", only: [:dev, :test], runtime: false},
+      {:ex_dna, "~> 1.6 and >= 1.6.0", only: [:dev, :test], runtime: false},
+      {:dialyxir, "~> 1.4 and >= 1.4.9", only: [:dev, :test], runtime: false}
     ]
   end
 
