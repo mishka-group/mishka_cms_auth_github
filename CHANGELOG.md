@@ -1,3 +1,8 @@
+# Changelog for MishkaCmsAuthGitHub 0.0.7
+
+- Every dependency is on its newest Hex release (earmark_parser 1.4.49 and mishka_gervaz 0.0.16 in `mix.lock`; every requirement in `mix.exs` names the newest minor); bcrypt_elixir 4.0.0 stays behind because ash_authentication and mishka_cms_core require `~> 3.0`
+- `mix hex.audit` reports no retired or vulnerable package
+
 # Changelog for MishkaCmsAuthGitHub 0.0.6
 
 - Needs mishka_cms_core 0.0.9; the GitHub sign-in itself does not change
