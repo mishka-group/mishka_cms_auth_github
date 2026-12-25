@@ -99,7 +99,7 @@ defmodule MishkaCmsAuthGitHub.MixProject do
     [
       licenses: ["Apache-2.0"],
       maintainers: ["Shahryar Tavakkoli"],
-      files: ~w(lib .formatter.exs mix.exs LICENSE README*),
+      files: ~w(lib .formatter.exs mix.exs LICENSE README* usage-rules.md usage-rules),
       links: %{
         "Mishka CMS" => "https://mishka.tools/cms",
         "Official document" => "https://mishka.tools/cms/docs",
